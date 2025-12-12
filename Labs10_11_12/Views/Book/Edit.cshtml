@@ -1,0 +1,20 @@
+﻿@model Labs10_11_12.Models.Book
+
+<h2>Edit Book</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <label>Title</label><br />
+    <input asp-for="Title" /><br /><br />
+
+    <label>Author</label><br />
+    <input asp-for="Author" /><br /><br />
+
+    <label>Description</label><br />
+    <textarea asp-for="Description"></textarea><br /><br />
+
+    <button type="submit">Save Changes</button>
+</form>
+
+<a asp-action="Index">Back to List</a>
